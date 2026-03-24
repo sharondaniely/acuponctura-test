@@ -1,0 +1,42 @@
+body, .md-typeset {
+  direction: rtl;
+  text-align: right;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  direction: rtl;
+  text-align: right;
+}
+
+.md-typeset ul,
+.md-typeset ol {
+  direction: rtl;
+}
+
+.md-nav {
+  direction: rtl;
+  text-align: right;
+}
+
+.md-header__title {
+  direction: rtl;
+}
+
+.md-footer-meta {
+  direction: rtl;
+}
+
+.md-typeset code,
+.md-typeset pre {
+  direction: ltr;
+  text-align: left;
+}
+
+.md-typeset table {
+  direction: rtl;
+}

@@ -1,0 +1,140 @@
+site_name: קורס אקופונקטורה
+site_description: קורס מקיף בן 5 שנים באקופונקטורה ורפואה סינית מסורתית
+site_url: https://sharondaniely.github.io/acuponctura-test/
+
+theme:
+  name: material
+  direction: rtl
+  language: he
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: מצב לילה
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: מצב יום
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.tabs.link
+    - toc.integrate
+  font:
+    text: Noto Sans Hebrew
+    code: Roboto Mono
+
+plugins:
+  - search:
+      lang: he
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - דף הבית: index.md
+  - מפת הקורס: CURRICULUM.md
+  - שנה 1 - יסודות:
+    - סקירה: year-1-foundations/README.md
+    - פילוסופיה:
+      - סקירה: year-1-foundations/module-01-philosophy/README.md
+      - מבוא לרפואה סינית: year-1-foundations/module-01-philosophy/01-intro-to-tcm.md
+      - תורת ין-יאנג: year-1-foundations/module-01-philosophy/02-yin-yang-theory.md
+      - חמשת האלמנטים: year-1-foundations/module-01-philosophy/03-five-elements.md
+      - חומרים חיוניים: year-1-foundations/module-01-philosophy/04-vital-substances.md
+      - גורמי מחלה: year-1-foundations/module-01-philosophy/05-causes-of-disease.md
+      - תרגילים: year-1-foundations/module-01-philosophy/exercises/01-philosophy-exercises.md
+    - מרידיאנים:
+      - סקירה: year-1-foundations/module-02-meridians/README.md
+      - מערכת המרידיאנים: year-1-foundations/module-02-meridians/01-meridian-system.md
+      - ערוץ הריאות: year-1-foundations/module-02-meridians/02-lung-channel.md
+      - מעי גס: year-1-foundations/module-02-meridians/03-large-intestine.md
+      - קיבה: year-1-foundations/module-02-meridians/04-stomach-channel.md
+      - טחול: year-1-foundations/module-02-meridians/05-spleen-channel.md
+      - לב: year-1-foundations/module-02-meridians/06-heart-channel.md
+      - מעי דק: year-1-foundations/module-02-meridians/07-small-intestine.md
+      - שלפוחית: year-1-foundations/module-02-meridians/08-bladder-channel.md
+      - כליות: year-1-foundations/module-02-meridians/09-kidney-channel.md
+      - קרום הלב: year-1-foundations/module-02-meridians/10-pericardium.md
+      - שלוש מבערות: year-1-foundations/module-02-meridians/11-triple-energizer.md
+      - כיס מרה: year-1-foundations/module-02-meridians/12-gallbladder.md
+      - כבד: year-1-foundations/module-02-meridians/13-liver-channel.md
+      - כלים יוצאי דופן: year-1-foundations/module-02-meridians/14-extraordinary-vessels.md
+      - מעשי:
+        - סקירה: year-1-foundations/module-02-meridians/practical/README.md
+        - טכניקות מישוש: year-1-foundations/module-02-meridians/practical/palpation-techniques.md
+        - מדריך מיקום נקודות: year-1-foundations/module-02-meridians/practical/point-location-guide.md
+    - אנטומיה:
+      - סקירה: year-1-foundations/module-03-anatomy/README.md
+      - שרירים ושלד: year-1-foundations/module-03-anatomy/01-musculoskeletal.md
+      - מערכת העצבים: year-1-foundations/module-03-anatomy/02-nervous-system.md
+      - מערכות איברים: year-1-foundations/module-03-anatomy/03-organ-systems.md
+      - אנטומיה של פני השטח: year-1-foundations/module-03-anatomy/04-surface-anatomy.md
+    - יסודות הדיקור:
+      - סקירה: year-1-foundations/module-04-intro-needling/README.md
+      - סוגי מחטים וציוד: year-1-foundations/module-04-intro-needling/01-needle-types-equipment.md
+      - טכניקת מחט נקייה: year-1-foundations/module-04-intro-needling/02-clean-needle-technique.md
+      - הכנסה בסיסית: year-1-foundations/module-04-intro-needling/03-basic-insertion.md
+      - תחושת דה-צ'י: year-1-foundations/module-04-intro-needling/04-deqi-sensation.md
+      - פרוטוקולים: year-1-foundations/module-04-intro-needling/practical/first-needling-protocols.md
+  - שנה 2 - רמת ביניים:
+    - סקירה: year-2-intermediate/README.md
+    - זאנג-פו:
+      - סקירה: year-2-intermediate/module-05-zangfu/README.md
+      - איברי זאנג: year-2-intermediate/module-05-zangfu/01-zang-organs.md
+      - איברי פו: year-2-intermediate/module-05-zangfu/02-fu-organs.md
+      - איברים יוצאי דופן: year-2-intermediate/module-05-zangfu/03-extraordinary-organs.md
+      - יחסי איברים: year-2-intermediate/module-05-zangfu/04-organ-relationships.md
+      - שעון האיברים: year-2-intermediate/module-05-zangfu/05-organ-clock.md
+    - פתולוגיה:
+      - סקירה: year-2-intermediate/module-06-pathology/README.md
+      - זיהוי דפוסים: year-2-intermediate/module-06-pathology/01-pattern-identification.md
+      - שמונה עקרונות: year-2-intermediate/module-06-pathology/02-eight-principles.md
+      - דפוסי צ'י ודם: year-2-intermediate/module-06-pathology/03-qi-blood-patterns.md
+      - דפוסי זאנג-פו: year-2-intermediate/module-06-pathology/04-zangfu-patterns.md
+      - שש השלבים: year-2-intermediate/module-06-pathology/05-six-stages.md
+      - ארבע הרמות: year-2-intermediate/module-06-pathology/06-four-levels.md
+      - דפוסי סאן ג'יאו: year-2-intermediate/module-06-pathology/07-san-jiao-patterns.md
+      - דפוסי ערוצים: year-2-intermediate/module-06-pathology/08-channel-patterns.md
+    - קומפנדיום סינדרומים:
+      - סקירה: year-2-intermediate/module-06b-syndromes/README.md
+    - אבחון:
+      - סקירה: year-2-intermediate/module-07-diagnosis/README.md
+      - התבוננות: year-2-intermediate/module-07-diagnosis/01-inspection.md
+      - אבחון לשון: year-2-intermediate/module-07-diagnosis/02-tongue-diagnosis.md
+      - הקשבה והרחה: year-2-intermediate/module-07-diagnosis/03-listening-smelling.md
+      - שאילה: year-2-intermediate/module-07-diagnosis/04-inquiry.md
+      - אבחון דופק: year-2-intermediate/module-07-diagnosis/05-pulse-diagnosis.md
+      - אבחון בטני: year-2-intermediate/module-07-diagnosis/06-abdominal-diagnosis.md
+    - חשיבה קלינית:
+      - סקירה: year-2-intermediate/module-07b-clinical-reasoning/README.md
+    - קטגוריות נקודות:
+      - סקירה: year-2-intermediate/module-08-point-categories/README.md
+    - טכניקות מתקדמות:
+      - סקירה: year-2-intermediate/module-09-needling-advanced/README.md
+  - שנה 3 - יישום קליני:
+    - סקירה: year-3-clinical/README.md
+  - שנה 4 - מתקדם:
+    - סקירה: year-4-advanced/README.md
+  - שנה 5 - מומחיות:
+    - סקירה: year-5-mastery/README.md
+  - תיאורי מקרה:
+    - סקירה: case-studies/README.md
+  - כלי אבחון:
+    - סקירה: diagnostic-tool/README.md
